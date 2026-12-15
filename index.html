@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="nl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; img-src 'self' data:; media-src 'self' blob:; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="theme-color" content="#10263a"><meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="app.webmanifest"><link rel="apple-touch-icon" href="icon.png"><link rel="stylesheet" href="style.css">
+<title>Huis Bel</title></head>
+<body><main>
+<header><img width="48" height="48" src="icon.png" alt=""><b>Huis Bel</b></header>
+<section id="install" hidden><h1>Zet Huis Bel op je beginscherm</h1>
+<p>Open deze pagina in Safari op je iPhone met iOS 16.4 of hoger.</p>
+<ol><li>Tik op <strong>Deel</strong> in Safari.</li><li>Kies <strong>Zet op beginscherm</strong>. Laat ‘Open als webapp’ aan als je die optie ziet.</li><li>Open <strong>Huis Bel</strong> via het nieuwe icoon.</li></ol></section>
+<section id="door" hidden><small id="stamp"></small><h1 id="title"></h1><p id="details"></p>
+<button id="back">Naar instellingen</button></section>
+<section id="setup" hidden><small>Voordeur</small><h1 id="headline">iPhone koppelen</h1>
+<p id="info" role="status"></p>
+<video id="video" playsinline muted hidden></video>
+<canvas id="qr" hidden></canvas>
+<button id="scan" hidden>Scan tabletcode</button>
+<button id="allow" hidden>Sta meldingen toe</button>
+<button id="copy" class="secondary" hidden>Privécode kopiëren</button>
+<button id="again" class="secondary" hidden>Opnieuw koppelen</button>
+<button id="remove" class="secondary" hidden>Afmelden op deze iPhone</button>
+</section>
+<p id="error" role="alert"></p>
+<footer>Alleen meldingen. Beeld en geluid blijven in Huis. De koppelcode is privé.</footer>
+</main><script src="jsQR.js"></script><script src="qrcode.js"></script><script src="app.js"></script></body></html>
