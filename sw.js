@@ -8,7 +8,7 @@ self.addEventListener('push',e=>{
  const old=Date.now()-at>60000;
  const title=type==='test'?'Testmelding ontvangen':type==='ring'?(old?'Er is aangebeld':'Er wordt aangebeld'):'Huis Bel';
  e.waitUntil(self.registration.showNotification(title,{
-  body:type==='test'?'De verbinding met de wandtablet werkt.':'Open de app Huis voor beeld en geluid.',
+  body:type==='test'?'De verbinding met de wandtablet werkt.':'Tik om de oproep in Huis Bel te openen.',
   tag:'huis-'+type,icon:'./icon.png',data:{type,at}
  }));
 });

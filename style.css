@@ -7,3 +7,20 @@ ol{padding-left:22px}li{margin:16px 0}button{display:block;width:100%;margin:12p
 .secondary{background:#203d55;color:white}button:disabled{opacity:.55}video,canvas{display:block;width:100%;margin:12px auto;max-width:440px;border-radius:12px}canvas{image-rendering:pixelated}video{max-height:42vh}
 footer{color:#aec3d3;font-size:14px;border-top:1px solid #335169;padding-top:18px;margin-top:30px}
 #error{color:#ffcbab}[hidden]{display:none!important}
+
+:root{color-scheme:dark;--bg:#060f1b;--panel:#172637;--panel2:#0e1b29;--line:#364858;--ink:#f2f6fa;--muted:#acbdcd;--button:#203346;--blue:#065bbb;--blue2:#1588e2;--gap:clamp(7px,1vw,17px)}
+body.poco-layout #pocoDock:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px;flex:none;border-top:1px solid var(--line);background:var(--panel2);padding:4px 6px max(5px,env(safe-area-inset-bottom,0px));z-index:5}
+body.poco-layout #pocoDock button{border:0;min-width:0;min-height:55px;display:grid;grid-template-rows:auto auto;align-content:center;justify-items:center;gap:3px;border-radius:10px;background:transparent;color:var(--muted);padding:4px 1px;font-size:11px;font-weight:600;white-space:nowrap;line-height:1.15}
+body.poco-layout #pocoDock .icon{width:24px;height:24px}
+body.poco-layout #pocoDock button[aria-current=page],body.poco-layout #pocoDock button[aria-expanded=true]{color:#a7ddff;background:#18364f}
+body.poco-layout #pocoDock button:active,body.poco-layout #pocoQuick button:active{background:#154c72}
+body{height:100vh;height:100dvh;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font:16px/1.4 -apple-system,system-ui,sans-serif}
+main{width:100%;max-width:760px;flex:1;min-height:0;overflow:auto;padding:max(14px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) 22px max(12px,env(safe-area-inset-left))}
+section{background:var(--panel);padding:17px;border-radius:16px;border:1px solid var(--line)}
+header{margin:0 3px 15px;gap:10px}header img{width:37px;height:37px}time{margin-left:auto;font-size:23px;font-weight:600;font-variant-numeric:tabular-nums}
+h1{font-size:25px;line-height:1.15;margin:6px 0 12px}p,small,footer{color:var(--muted)}small{font-size:14px}button{background:var(--blue);color:white;min-height:50px;border-radius:13px;font-size:16px;margin:6px 0}button.secondary{background:var(--button);color:var(--ink)}
+#picture{display:block;width:100%;background:#000;object-fit:contain;max-height:49dvh;border-radius:10px}
+#talkRow{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:12px}
+#talkRow button{border-radius:40px;padding:10px 4px;font-size:15px}#hang{background:#b9293d}#mic[aria-pressed=true]{background:#087753}
+#pocoDock button{margin:0}.icon{stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}footer{font-size:12px;text-align:center;margin-top:18px;padding-top:12px}
+@media(orientation:landscape) and (max-height:510px){body:has(#talkRow:not([hidden])) header,body:has(#talkRow:not([hidden])) footer{display:none}#door:has(#picture:not([hidden])){display:grid;grid-template-columns:1.7fr 1fr;gap:5px 12px;padding:8px}#picture{grid-area:1/1/5/2;max-height:65dvh}#talkRow{grid-template-columns:1fr;gap:2px;margin:0}#door *{margin:0}#door h1{font-size:18px}#talkRow button{min-height:40px}}
